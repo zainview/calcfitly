@@ -176,6 +176,22 @@
             .calc-card { padding: 24px; }
             .goal-grid { grid-template-columns: 1fr; }
         }
+        /* ===== Related article buttons ===== */
+.read-next { background: #fff; border: 1px solid var(--border); border-radius: 20px; padding: 26px 28px; margin-bottom: 22px; }
+.read-next h3 { color: var(--green-dark); font-size: 1.15em; margin: 0 0 6px; }
+.read-next .rn-sub { color: var(--muted); font-size: 0.94em; margin: 0 0 16px; }
+.rn-btns { display: flex; flex-wrap: wrap; gap: 10px; }
+.rn-btn { display: inline-flex; align-items: center; gap: 8px; background: #eefaf4; color: var(--green-dark); border: 1px solid #bfe9d5; border-radius: 999px; padding: 11px 18px; font-weight: 600; font-size: 0.94em; text-decoration: none; transition: 0.2s; }
+.rn-btn:hover { background: var(--green); color: #fff; border-color: var(--green); transform: translateY(-2px); }
+.rn-quick { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 18px; }
+.rn-quick a { display: inline-block; background: rgba(255,255,255,0.16); color: #fff; border: 1px solid rgba(255,255,255,0.55); border-radius: 999px; padding: 10px 18px; font-weight: 600; font-size: 0.92em; text-decoration: none; }
+.rn-quick a:hover { background: #fff; color: var(--green-dark); }
+.rn-inline { color: var(--muted); font-size: 0.92em; margin-top: 14px; text-align: center; }
+.rn-inline a { color: var(--green-dark); font-weight: 600; }
+@media (max-width: 768px) {
+    .read-next { padding: 22px 20px; }
+    .rn-btn { font-size: 0.9em; padding: 10px 15px; }
+}
     </style>
 </head>
 <body>
@@ -256,6 +272,7 @@
                     <div class="maintain-label">Your Maintenance Calories (TDEE)</div>
                     <div class="maintain-num"><span id="maintainValue">0</span></div>
                     <div class="maintain-sub">kcal per day · BMR: <span id="bmrValue">0</span> kcal</div>
+                                <p class="rn-inline">Want the full plan? <a href="/blog/how-to-lose-weight-safely/">Read: How to Lose Weight Safely</a></p>
                 </div>
 
                 <div class="goal-grid">
@@ -346,7 +363,21 @@
             </ul>
         </div>
     </section>
-
+<!-- RELATED READING: CALORIES -->
+<section class="section">
+    <div class="read-next">
+        <h3>📚 Read Next: Make Your Number Work</h3>
+        <p class="rn-sub">What to do with your calorie target, step by step.</p>
+        <div class="rn-btns">
+            <a class="rn-btn" href="/blog/how-many-calories-should-i-eat-a-day/">How Many Calories a Day?</a>
+            <a class="rn-btn" href="/blog/what-is-a-calorie-deficit/">What Is a Calorie Deficit?</a>
+            <a class="rn-btn" href="/blog/what-is-tdee/">What Is TDEE?</a>
+            <a class="rn-btn" href="/blog/bmr-vs-tdee/">BMR vs TDEE</a>
+            <a class="rn-btn" href="/blog/how-to-lose-weight-safely/">How to Lose Weight Safely</a>
+            <a class="rn-btn" href="/blog/weight-loss-plateau/">Weight Loss Plateau</a>
+        </div>
+    </div>
+</section>
     <!-- FAQ -->
     <section class="section">
         <span class="section-tag">FAQs</span>
@@ -390,6 +421,10 @@
             <h2>Turn Calories Into Macros 🥗</h2>
             <p>Split your daily calories into the perfect protein, carbs, and fat targets.</p>
             <a href="/macro-calculator/" class="btn-white">Try Macro Calculator — Free</a>
+                        <div class="rn-quick">
+                <a href="/blog/what-is-a-calorie-deficit/">What is a calorie deficit?</a>
+                <a href="/blog/weight-loss-plateau/">Why weight loss stops</a>
+            </div>
         </div>
     </section>
 
