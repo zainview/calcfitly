@@ -13,7 +13,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Body Fat Calculator — US Navy Method Free | CalcFitly</title>
-    <meta name="description" content="Free Body Fat Calculator using the US Navy method: estimate your body fat percentage, fat mass, and lean mass with just a tape measure. No sign-up, 100% private.">
+        <meta name="description" content="Free Body Fat Calculator: estimate your body fat percentage with the US Navy tape method. Get fat mass and lean mass. No sign-up, 100% private.">
+       <link rel="canonical" href="https://calcfitly.com/body-fat-calculator/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="CalcFitly">
+    <meta property="og:title" content="Body Fat Calculator — US Navy Method Free">
+    <meta property="og:description" content="Estimate body fat percentage, fat mass and lean mass with a tape measure. US Navy method, free, no sign-up, 100% private.">
+    <meta property="og:url" content="https://calcfitly.com/body-fat-calculator/">
+    <meta property="og:image" content="https://calcfitly.com/images/body-fat-calculator-og.webp">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Body Fat Calculator — US Navy method with waist, neck and height">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Body Fat Calculator — US Navy Method Free">
+    <meta name="twitter:description" content="Estimate body fat percentage, fat mass and lean mass with a tape measure. Free and private.">
+    <meta name="twitter:image" content="https://calcfitly.com/images/body-fat-calculator-og.webp">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💪</text></svg>">
 
     <script type="application/ld+json">
@@ -55,6 +69,17 @@
           "@type": "Question",
           "name": "Is my data saved when I use this calculator?",
           "acceptedAnswer": { "@type": "Answer", "text": "No. All calculations run entirely in your browser. Your measurements and results are never stored or sent anywhere." }
+        }
+                ,
+        {
+          "@type": "Question",
+          "name": "What is a healthy waist-to-height ratio?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Under 0.5 for most adults. Divide your waist in cm by your height in cm. A 175 cm person should keep the waist under about 87 cm. A result of 0.5–0.6 means higher risk, and over 0.6 means high risk." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the US Navy method work for very muscular people?",
+          "acceptedAnswer": { "@type": "Answer", "text": "It can be a few points off. A thick neck lowers the estimate, so a lean lifter may read lower than the true number. Treat the result as a trend, not a lab value, and measure at the same time of day each time." }
         }
       ]
     }
@@ -181,6 +206,22 @@
             .input-row { grid-template-columns: 1fr; }
             .calc-card { padding: 24px; }
             .stat-grid { grid-template-columns: 1fr; }
+            /* ===== Related article buttons ===== */
+.read-next { background: #fff; border: 1px solid var(--border); border-radius: 20px; padding: 26px 28px; margin-bottom: 22px; }
+.read-next h3 { color: var(--green-dark); font-size: 1.15em; margin: 0 0 6px; }
+.read-next .rn-sub { color: var(--muted); font-size: 0.94em; margin: 0 0 16px; }
+.rn-btns { display: flex; flex-wrap: wrap; gap: 10px; }
+.rn-btn { display: inline-flex; align-items: center; gap: 8px; background: #eefaf4; color: var(--green-dark); border: 1px solid #bfe9d5; border-radius: 999px; padding: 11px 18px; font-weight: 600; font-size: 0.94em; text-decoration: none; transition: 0.2s; }
+.rn-btn:hover { background: var(--green); color: #fff; border-color: var(--green); transform: translateY(-2px); }
+.rn-quick { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 18px; }
+.rn-quick a { display: inline-block; background: rgba(255,255,255,0.16); color: #fff; border: 1px solid rgba(255,255,255,0.55); border-radius: 999px; padding: 10px 18px; font-weight: 600; font-size: 0.92em; text-decoration: none; }
+.rn-quick a:hover { background: #fff; color: var(--green-dark); }
+.rn-inline { color: var(--muted); font-size: 0.92em; margin-top: 14px; text-align: center; }
+.rn-inline a { color: var(--green-dark); font-weight: 600; }
+@media (max-width: 768px) {
+    .read-next { padding: 22px 20px; }
+    .rn-btn { font-size: 0.9em; padding: 10px 15px; }
+}
         }
     </style>
 </head>
@@ -266,6 +307,7 @@
                     <div class="bf-label">Your Estimated Body Fat</div>
                     <div class="bf-num"><span id="bfValue">0</span>%</div>
                     <span class="bf-cat" id="bfCategory">Fitness</span>
+                                    <p class="rn-inline">Not sure if your number is healthy? <a href="/blog/what-is-body-fat-percentage/">Read: healthy ranges</a></p>
                 </div>
 
                 <div class="stat-grid">
@@ -300,7 +342,41 @@
             <p>This calculator uses the <strong>US Navy circumference method</strong> — a formula developed for the military to estimate body fat using simple tape measurements. It compares your waist and neck (plus hips for women) to your height, because the relationship between these circumferences reliably predicts body density.</p>
             <p>When measurements are taken correctly, the Navy method is typically accurate within <strong>3–4%</strong> of lab-based methods like DEXA scans — making it one of the best free, at-home options available. No expensive equipment, no appointments, just a tape measure and 60 seconds.</p>
         </div>
+        <div class="content-card">
+            <h3>🧾 Worked Example (Man, 30 Years)</h3>
+            <p>Height 178 cm, neck 38 cm, waist 92 cm, weight 80 kg. The Navy formula gives about <strong>22% body fat</strong>. That is 17.6 kg of fat mass and 62.4 kg of lean mass. A woman with the same waist usually reads a few points higher, because the formula also counts hip size.</p>
+            <table class="bf-table">
+                <tr><th>Step</th><th>Value</th></tr>
+                <tr><td>Waist minus neck</td><td>92 − 38 = 54 cm</td></tr>
+                <tr><td>Height</td><td>178 cm</td></tr>
+                <tr><td>Estimated body fat</td><td>about 22%</td></tr>
+                <tr><td>Fat mass (80 kg)</td><td>17.6 kg</td></tr>
+                <tr><td>Lean mass (80 kg)</td><td>62.4 kg</td></tr>
+            </table>
+            <p style="margin-top:12px;">Run the same numbers twice and you should get the same result. A 1 cm error on the waist moves the answer by about <strong>1%</strong>, so measure twice and use the same spot each time.</p>
+        </div>
 
+        <div class="content-card">
+            <h3>📐 Waist-to-Height Ratio: The 30-Second Check</h3>
+            <p>Divide your waist by your height. The result is a second, cheap screen for health risk. It needs no gender, age or formula.</p>
+            <table class="bf-table">
+                <tr><th>Waist ÷ height</th><th>What it means</th></tr>
+                <tr><td>Under 0.5</td><td>Healthy range for most adults</td></tr>
+                <tr><td>0.5 – 0.6</td><td>Higher risk — worth acting on</td></tr>
+                <tr><td>Over 0.6</td><td>High risk — talk to a doctor</td></tr>
+            </table>
+            <p style="margin-top:12px;">Max waist for the 0.5 rule: 80 cm at 160 cm height, 85 cm at 170 cm, 90 cm at 180 cm. The same limit applies to men and women.</p>
+        </div>
+
+        <div class="content-card">
+            <h3>⚠️ Where This Method Stops Working</h3>
+            <ul>
+                <li><strong>Very muscular people:</strong> a thick neck can make the result look a few points lower than the true number.</li>
+                <li><strong>Above about 35% body fat:</strong> the tape method gets less exact, because a large waist is hard to measure in the same spot.</li>
+                <li><strong>Pregnancy, swelling or a very large belly:</strong> the waist measure is not reliable. Ask a doctor instead.</li>
+                <li><strong>Best use:</strong> compare your own numbers over 2–4 weeks. The trend is more useful than one single reading. DEXA is the lab standard if you need an exact figure.</li>
+            </ul>
+        </div>
         <div class="content-card">
             <h3>📊 Body Fat Categories (ACE Standards)</h3>
             <table class="bf-table">
@@ -343,7 +419,23 @@
             </ul>
         </div>
     </section>
-
+<!-- RELATED READING: BODY FAT -->
+<section class="section">
+    <div class="read-next">
+        <h3>📚 Read Next: Body Fat, Explained</h3>
+        <p class="rn-sub">What your number means, and what moves it.</p>
+        <div class="rn-btns">
+            <a class="rn-btn" href="/blog/what-is-body-fat-percentage/">What Is Body Fat Percentage?</a>
+            <a class="rn-btn" href="/blog/bmi-vs-body-fat/">BMI vs Body Fat</a>
+            <a class="rn-btn" href="/blog/what-is-waist-to-height-ratio/">Waist-to-Height Ratio</a>
+            <a class="rn-btn" href="/blog/weight-loss-vs-fat-loss/">Weight Loss vs Fat Loss</a>
+            <a class="rn-btn" href="/blog/cardio-vs-weights-for-fat-loss/">Cardio vs Weights</a>
+            <a class="rn-btn" href="/blog/body-recomposition/">Body Recomposition</a>
+            <a class="rn-btn" href="/blog/how-much-fat-should-you-eat/">How Much Fat Should You Eat?</a>
+            <a class="rn-btn" href="/blog/is-bmi-accurate/">Is BMI Accurate?</a>
+        </div>
+    </div>
+</section>
     <!-- FAQ -->
     <section class="section">
         <span class="section-tag">FAQs</span>
@@ -378,6 +470,14 @@
                 <summary>Is my data saved when I use this calculator?</summary>
                 <p>No. All calculations run entirely in your browser. Your measurements and results are never stored or sent anywhere.</p>
             </details>
+                        <details>
+                <summary>What is a healthy waist-to-height ratio?</summary>
+                <p>Under 0.5 for most adults. Divide your waist in cm by your height in cm. A 175 cm person should keep the waist under about 87 cm. A result of 0.5–0.6 means higher risk, and over 0.6 means high risk.</p>
+            </details>
+            <details>
+                <summary>Does the US Navy method work for very muscular people?</summary>
+                <p>It can be a few points off. A thick neck lowers the estimate, so a lean lifter may read lower than the true number. Treat the result as a trend, not a lab value, and measure at the same time of day each time.</p>
+            </details>
         </div>
     </section>
 
@@ -387,6 +487,10 @@
             <h2>Ready to Lower Your Body Fat? 📉</h2>
             <p>Get your personal calorie target and see exactly when you'll reach your goal.</p>
             <a href="/weight-loss-calculator/" class="btn-white">Try Weight Loss Calculator — Free</a>
+                        <div class="rn-quick">
+                <a href="/blog/what-is-body-fat-percentage/">What does my % mean?</a>
+                <a href="/blog/bmi-vs-body-fat/">Body fat vs BMI</a>
+            </div>
         </div>
     </section>
 
