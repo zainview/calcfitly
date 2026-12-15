@@ -13,7 +13,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Macro Calculator — Protein, Carbs & Fat Free | CalcFitly</title>
-    <meta name="description" content="Free Macro Calculator: split your daily calories into the perfect protein, carb, and fat targets for weight loss, maintenance, or muscle gain. No sign-up, 100% private.">
+        <meta name="description" content="Free Macro Calculator: split your calories into protein, carb and fat grams for fat loss, maintenance or muscle gain. No sign-up, 100% private.">
+        <link rel="canonical" href="https://calcfitly.com/macro-calculator/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="CalcFitly">
+    <meta property="og:title" content="Macro Calculator — Protein, Carbs & Fat Free">
+    <meta property="og:description" content="Split your daily calories into protein, carb and fat grams for fat loss, maintenance or muscle gain. Free, no sign-up, 100% private.">
+    <meta property="og:url" content="https://calcfitly.com/macro-calculator/">
+    <meta property="og:image" content="https://calcfitly.com/images/macro-calculator-og.webp">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Macro Calculator — daily protein, carb and fat grams for 2,000 calories">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Macro Calculator — Protein, Carbs & Fat Free">
+    <meta name="twitter:description" content="Get your daily protein, carb and fat grams. Free and private.">
+    <meta name="twitter:image" content="https://calcfitly.com/images/macro-calculator-og.webp">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💪</text></svg>">
 
     <script type="application/ld+json">
@@ -55,6 +69,17 @@
           "@type": "Question",
           "name": "Is my data saved when I use this calculator?",
           "acceptedAnswer": { "@type": "Answer", "text": "No. All calculations run entirely in your browser. Your details and results are never stored or sent anywhere." }
+        }
+                ,
+        {
+          "@type": "Question",
+          "name": "How do I turn macro percentages into grams?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Multiply your daily calories by the percentage, then divide by the calories in each gram: 4 for protein and carbs, 9 for fat. Example: 2,000 kcal × 40% protein = 800 kcal ÷ 4 = 200 g. At 30% fat: 2,000 × 0.30 = 600 kcal ÷ 9 = 67 g." }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I have to track macros forever?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Most people track closely for 4–8 weeks to learn portion sizes, then check in once or twice a week. Your weight trend, energy and gym progress tell you if you are close. Tracking is a tool, not a rule." }
         }
       ]
     }
@@ -186,7 +211,21 @@
             .nav-links.open { display: flex; }
             .input-row { grid-template-columns: 1fr; }
             .calc-card { padding: 24px; }
-        }
+        
+        /* ===== Related article buttons ===== */
+.read-next { background: #fff; border: 1px solid var(--border); border-radius: 20px; padding: 26px 28px; margin-bottom: 22px; }
+.read-next h3 { color: var(--green-dark); font-size: 1.15em; margin: 0 0 6px; }
+.read-next .rn-sub { color: var(--muted); font-size: 0.94em; margin: 0 0 16px; }
+.rn-btns { display: flex; flex-wrap: wrap; gap: 10px; }
+.rn-btn { display: inline-flex; align-items: center; gap: 8px; background: #eefaf4; color: var(--green-dark); border: 1px solid #bfe9d5; border-radius: 999px; padding: 11px 18px; font-weight: 600; font-size: 0.94em; text-decoration: none; transition: 0.2s; }
+.rn-btn:hover { background: var(--green); color: #fff; border-color: var(--green); transform: translateY(-2px); }
+.rn-quick { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 18px; }
+.rn-quick a { display: inline-block; background: rgba(255,255,255,0.16); color: #fff; border: 1px solid rgba(255,255,255,0.55); border-radius: 999px; padding: 10px 18px; font-weight: 600; font-size: 0.92em; text-decoration: none; }
+.rn-quick a:hover { background: #fff; color: var(--green-dark); }
+@media (max-width: 768px) {
+    .read-next { padding: 22px 20px; }
+    .rn-btn { font-size: 0.9em; padding: 10px 15px; }
+}
     </style>
 </head>
 <body>
@@ -386,8 +425,57 @@
             </ul>
             <p>Most people do well recalculating every 6–8 weeks during an active fat-loss or muscle-gain phase.</p>
         </div>
-    </section>
+                <div class="content-card">
+            <h3>🧮 Worked Example: 80 kg Man, 2,100 Calories</h3>
+            <p>Meet a 30-year-old man: 178 cm, 80 kg, trains 3–5 days a week, goal = lose fat. His maintenance is about 2,600 kcal, so he eats <strong>2,100 kcal</strong> a day. He picks the high-protein split (40% protein, 30% carbs, 30% fat).</p>
+            <ul>
+                <li><strong>Protein 40%:</strong> 2,100 × 0.40 = 840 kcal ÷ 4 = <strong>210 g</strong></li>
+                <li><strong>Carbs 30%:</strong> 2,100 × 0.30 = 630 kcal ÷ 4 = <strong>158 g</strong></li>
+                <li><strong>Fat 30%:</strong> 2,100 × 0.30 = 630 kcal ÷ 9 = <strong>70 g</strong></li>
+            </ul>
+            <p>Check: 840 + 630 + 630 = 2,100 kcal. Over 4 meals, that is about 52 g protein, 40 g carbs and 17 g fat per meal.</p>
+        </div>
 
+        <div class="content-card">
+            <h3>📊 Macro Percent to Grams at 2,000 kcal</h3>
+            <p>The calculator gives you grams, not percentages. Here is what each split looks like on a 2,000 kcal day:</p>
+            <table class="macro-table">
+                <tr><th>Split</th><th>Protein</th><th>Carbs</th><th>Fat</th></tr>
+                <tr><td>🍽️ Balanced (30 / 40 / 30)</td><td>150 g</td><td>200 g</td><td>67 g</td></tr>
+                <tr><td>🥩 Low Carb (35 / 25 / 40)</td><td>175 g</td><td>125 g</td><td>89 g</td></tr>
+                <tr><td>🍗 High Protein (40 / 30 / 30)</td><td>200 g</td><td>150 g</td><td>67 g</td></tr>
+            </table>
+            <p style="margin-top:12px;"><strong>Formula:</strong> grams = calories × percentage ÷ 4 for protein and carbs, or ÷ 9 for fat.</p>
+        </div>
+
+        <div class="content-card">
+            <h3>⚠️ What Macros Can't Do</h3>
+            <p>Macros are a useful tool, not a rule. Keep these limits in mind:</p>
+            <ul>
+                <li><strong>You don't have to track to lose fat.</strong> A calorie deficit and enough protein do most of the work. Some people do well with simple portions and no numbers.</li>
+                <li><strong>Food quality still matters.</strong> Fiber, fruit, vegetables and sleep affect hunger and health in ways macros do not show.</li>
+                <li><strong>Small misses are normal.</strong> Being 5–10 g off each target is fine. Weekly averages beat daily perfection.</li>
+                <li><strong>Health conditions:</strong> kidney disease, diabetes, pregnancy or eating-disorder history need a doctor or dietitian — not an online calculator.</li>
+            </ul>
+        </div>
+    </section>
+    <!-- RELATED READING: MACROS -->
+    <section class="section">
+        <div class="read-next">
+            <h3>📚 Read Next: Make Your Macros Work</h3>
+            <p class="rn-sub">Short guides that explain each number on your result card.</p>
+            <div class="rn-btns">
+                <a class="rn-btn" href="/blog/macros-explained/">Macros Explained</a>
+                <a class="rn-btn" href="/blog/how-many-carbs-should-you-eat/">How Many Carbs a Day?</a>
+                <a class="rn-btn" href="/blog/how-much-fat-should-you-eat/">How Much Fat a Day?</a>
+                <a class="rn-btn" href="/blog/how-much-protein-do-you-need/">How Much Protein Do You Need?</a>
+                <a class="rn-btn" href="/blog/how-many-calories-should-i-eat-a-day/">How Many Calories a Day?</a>
+                <a class="rn-btn" href="/blog/high-protein-foods/">High-Protein Foods (Chart)</a>
+                <a class="rn-btn" href="/blog/meal-prep-for-beginners/">Meal Prep for Beginners</a>
+                <a class="rn-btn" href="/blog/how-much-fiber-do-you-need/">How Much Fiber Do You Need?</a>
+            </div>
+        </div>
+    </section>
     <!-- FAQ -->
     <section class="section">
         <span class="section-tag">FAQs</span>
@@ -422,6 +510,14 @@
                 <summary>Is my data saved when I use this calculator?</summary>
                 <p>No. All calculations run entirely in your browser. Your details and results are never stored or sent anywhere.</p>
             </details>
+                        <details>
+                <summary>How do I turn macro percentages into grams?</summary>
+                <p>Multiply your daily calories by the percentage, then divide by the calories in each gram: 4 for protein and carbs, 9 for fat. Example: 2,000 kcal × 40% protein = 800 kcal ÷ 4 = 200 g. At 30% fat: 2,000 × 0.30 = 600 kcal ÷ 9 = 67 g.</p>
+            </details>
+            <details>
+                <summary>Do I have to track macros forever?</summary>
+                <p>No. Most people track closely for 4–8 weeks to learn portion sizes, then check in once or twice a week. Your weight trend, energy and gym progress tell you if you are close. Tracking is a tool, not a rule.</p>
+            </details>
         </div>
     </section>
 
@@ -431,6 +527,10 @@
             <h2>Don't Forget Your Water 💧</h2>
             <p>Hydration affects hunger, energy, and performance. Find your daily water target.</p>
             <a href="/water-intake-calculator/" class="btn-white">Try Water Calculator — Free</a>
+                        <div class="rn-quick">
+                <a href="/blog/macros-explained/">What are macros?</a>
+                <a href="/blog/meal-prep-for-beginners/">How to hit your macros</a>
+            </div>
         </div>
     </section>
 
