@@ -1,2 +1,2 @@
-# calcfitly.com
-(https://calcfitly.com)
+# CalcFitly
+https://calcfitly.com
