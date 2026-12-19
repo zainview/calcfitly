@@ -591,6 +591,16 @@
     <image:title>How Much Fiber Do You Need a Day? (Chart by Age)</image:title>
   </image:image>
 </url>
+        <url>
+  <loc>https://calcfitly.com/blog/how-much-protein-per-meal/</loc>
+  <lastmod>2026-12-19</lastmod>
+  <changefreq>monthly</changefreq>
+  <priority>0.8</priority>
+  <image:image>
+    <image:loc>https://calcfitly.com/images/how-much-protein-per-meal-og.webp</image:loc>
+    <image:title>How Much Protein Per Meal? Chart by Body Weight</image:title>
+  </image:image>
+</url>
   <!-- ===== STATIC PAGES ===== -->
   <url>
     <loc>https://calcfitly.com/about/</loc>
